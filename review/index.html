@@ -50,16 +50,21 @@
       </section>
 
       <section aria-labelledby="explore"><h2 id="explore">Explore without a radio</h2>
-        <p>In version 1.2.46 (58) or later, choose “Explore without a radio” on Connect, then “Get started.” The labelled review mode uses a simulated companion with fictional contacts, conversations, rooms and repeaters. It runs the normal app screens and command handling without opening Bluetooth, USB, TCP or radio connections. Earlier versions offer only a read-only preview.</p>
+        <p>No account, radio, payment or pairing is required. The banner identifies a simulated session with fictional contacts. This works offline.</p>
         <ol>
-          <li>Accept the community terms and choose whether to share crash reports. Bluetooth, location and notification permissions may be denied for this walkthrough.</li>
-          <li>Use Chats to view and send sample messages. Open Network &gt; Rooms &gt; Ranger Station; use the sample password <code>hello</code> or leave it blank. Leave “Remember password” off. Room history and replies are simulated.</li>
-          <li>Explore sample repeater details, telemetry and tools. Their sample password is also <code>hello</code> or blank.</li>
-          <li>The persistent review banner has Help and Exit. Exit, or Android Back from the home screen, returns to normal Connect.</li>
+          <li>Accept the community terms and choose your diagnostic preferences. You can decline Bluetooth, location and notifications. On the connection screen choose <strong>Explore without a radio</strong>. If shown, tap Get started.</li>
+          <li>In Chats, open Ava Stone and send a practice message. Try “How is the signal?” Replies are simulated and can vary by version.</li>
+          <li>Open Network to see sample contacts, repeaters and rooms. For a sample room, choose Rooms → Ranger Station. Leave the sample password blank or use the example shown in Help. Do not use real credentials.</li>
+          <li>Inspect the sample Map, then open Tools → Radio Stats. Allow a few seconds for the graph to update. In supported versions, Live Packets also shows simulated observations.</li>
+          <li>Choose Help for a reminder of the limits. Exit discards sample messages and settings and returns to the connection screen.</li>
         </ol>
-        <p>Sample settings, credentials and messages are held in memory and discarded on exit. Review map tiles use a separate cache. This walkthrough does not test RF coverage, real message delivery, Bluetooth reliability, GPS, or the connected-device foreground service. Those functions require their normal platform and hardware conditions; the separate video below demonstrates the foreground-service controls.</p>
-        <p>Contacts, conversations, settings, and other app data are stored locally on your device. There is no Meshtail login, and the app does not sell in-app purchases.</p>
-        <p>The demonstration below uses a local firmware simulator connected over TCP to an Android emulator. It demonstrates the app's TCP software path only; it is not evidence of Bluetooth operation, RF transmission, or real-world mesh coverage.</p>
+        <p>Explore uses a local schematic. Live delivery, radio range, Bluetooth recovery, phone GPS, terrain downloads and background reception require separate checks.</p>
+        <h3>Android walkthrough</h3>
+        <p>This 30-second preview from a development version shows a check-in, signal check, contacts, map, diagnostics and simulated packets. Closed beta 97 has different sample history and replies. The preview does not demonstrate live radio reception.</p>
+        <video controls playsinline preload="metadata" style="display:block;width:100%;background:#000" aria-label="Meshtail walkthrough with on-screen explanations and simulated data">
+          <source src="explore-android.mp4" type="video/mp4">
+          <a href="explore-android.mp4">Open the Android walkthrough</a>
+        </video>
       </section>
 
       <section aria-labelledby="background"><h2 id="background">Keeping an Android radio connection active</h2>
@@ -74,7 +79,7 @@
       </section>
 
       <section aria-labelledby="demonstration"><h2 id="demonstration">Background connection demonstration</h2>
-        <p>Meshtail 1.2.45 (57), Android emulator, fictional companion “Alice.” The recording shows enabling background connection, leaving the app, its ongoing connection notification, returning, and turning background connection off. Battery-optimization exemption is declined during this demonstration.</p>
+        <p>Meshtail 1.2.45 (57), Android emulator, fictional companion “Alice” over simulated TCP. The recording shows enabling background connection, leaving the app, its ongoing connection notification, returning, and turning background connection off. Battery-optimization exemption is declined during this demonstration.</p>
         <video controls preload="metadata" style="display:block;width:100%;max-height:720px;background:#000" aria-label="Meshtail background connection demonstration">
           <source src="meshtail-background-captioned.mp4" type="video/mp4">
           <a href="meshtail-background-captioned.mp4">Open the demonstration video</a>
