@@ -47,7 +47,7 @@
       <div class="brand"><span class="mark" aria-hidden="true"></span>Meshtail</div>
       <p class="eyebrow">Privacy</p>
       <h1>Privacy Policy</h1>
-      <p class="effective">Effective October 19, 2026</p>
+      <p class="effective">Effective December 18, 2026</p>
       <nav class="language-nav" aria-label="Policy language">
         <ul>
           <li><a href="./" lang="en" hreflang="en" aria-current="page">English</a></li>
@@ -70,7 +70,10 @@
 
       <section aria-labelledby="internet"><h2 id="internet">Optional internet access</h2>
         <p>Meshtail asks before its optional internet features run. Offline-only mode blocks new app-initiated optional third-party requests; requests already started or queued may complete. Already downloaded map tiles can still be shown. Turning on internet access does not itself publish your chats or radio keys.</p>
-        <p>If you use online maps or download offline areas, the selected tile provider (OpenStreetMap, CARTO, Esri, OpenTopoMap, or Coalition) receives tile requests that indicate the map area and your IP address. Elevation/line-of-sight lookups send requested coordinates to Open-Meteo. Link previews, inline images, and links you choose to open contact their destination providers, which can see your IP address and the requested URL or area. Direct-APK update checks contact ve6btc.com; firmware-release checks may contact GitHub. Providers handle data under their own policies. Cached map tiles and downloaded areas stay on your device until you clear them or uninstall the app.</p>
+        <p>If you use online maps or download offline areas, the selected tile provider (OpenStreetMap, CARTO, Esri, OpenTopoMap, or Coalition) receives tile requests that indicate the map area and your IP address. Link previews, inline images, and links you choose to open contact their destination providers, which can see your IP address and the requested URL or area. Direct-APK update checks contact ve6btc.com; firmware-release checks may contact GitHub. Providers handle data under their own policies. Cached map tiles and downloaded areas stay on your device until you clear them or uninstall the app.</p>
+        <h3>Terrain and elevation</h3>
+        <p>For antenna coverage and line of sight, build 97 sends the requested coordinates to Open-Meteo. Versions using Copernicus DEM download the terrain blocks they need from Amazon Web Services (AWS). AWS can see your IP address and the requested area. Meshtail calculates elevations on your device without sending exact coordinates to AWS in these requests.</p>
+        <p>The app caches up to 64 MiB of terrain on your device. Offline-only mode uses available cached terrain. Automatic cleanup removes blocks unused for more than 30 days. Older blocks may be removed sooner to make room, and the operating system may clear the cache.</p>
         <p>These app-controlled internet choices do not govern the independent Google ML Kit metrics described below.</p>
       </section>
 
