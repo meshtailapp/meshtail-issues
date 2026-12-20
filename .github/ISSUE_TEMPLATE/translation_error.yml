@@ -10,7 +10,7 @@ body:
         Help improve Meshtail's translations. Search existing reports first, and report one text correction per issue.
         **Reports and attachments here are public.** Include only app interface text. Do not include private messages, names, radio/channel keys, identifiers, precise locations, or unreviewed logs.
         The app can prefill its version and interface language; it does not attach report text, screenshots, or diagnostics. You review and submit this form yourself.
-        For private support or security concerns, email **support@meshtail.app** instead.
+        For private support, safety or security concerns, email **support@meshtail.app** instead.
   - type: input
     id: language
     attributes:
@@ -50,8 +50,8 @@ body:
     id: app-version
     attributes:
       label: Meshtail version and build
-      description: Shown in Settings > Diagnostics & about. Correct the prefilled value if necessary.
-      placeholder: "Example: 1.2.54 (67)"
+      description: Shown in Settings > App > Diagnostics & about. Correct the prefilled value if necessary.
+      placeholder: "1.2.83 (97)"
     validations:
       required: true
   - type: textarea

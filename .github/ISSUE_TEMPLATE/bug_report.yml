@@ -8,12 +8,12 @@ body:
       value: |
         Thanks for helping improve Meshtail. Search existing issues first and add to an existing report when it matches.
         **Reports and attachments here are public.** Do not post passwords, radio/channel keys, private messages, precise locations, or unreviewed logs.
-        For private diagnostics or security concerns, email **support@meshtail.app** instead. Never publish a full app backup.
+        For safety or security concerns, email **support@meshtail.app**. Keep receipts, transaction IDs, private diagnostics and backups out of public reports.
   - type: input
     id: app-version
     attributes:
       label: Meshtail version and build
-      placeholder: "Example: 1.2.40 (52); shown in Settings > Diagnostics & about"
+      placeholder: "1.2.83 (97) in Settings > App > Diagnostics & about"
     validations:
       required: true
   - type: input
@@ -27,7 +27,7 @@ body:
     id: distribution
     attributes:
       label: Install source
-      placeholder: Google Play testing or sideload APK
+      placeholder: Google Play closed test, TestFlight, App Store or another source
     validations:
       required: true
   - type: input
@@ -39,7 +39,7 @@ body:
     id: radio
     attributes:
       label: Radio model, firmware version, and connection type
-      placeholder: "Example: RAK4631, firmware version, Bluetooth / USB / Wi-Fi. No keys or device addresses."
+      placeholder: "For a real radio, include model, firmware and connection type. For the demo, write Explore. Omit keys and device addresses."
   - type: dropdown
     id: area
     attributes:
@@ -47,10 +47,12 @@ body:
       options:
         - Connection or switching radios
         - Chats and channels
+        - Explore without a radio
         - Room servers
         - Contacts and discovery
         - Repeater Manager, alarms, or clocks
         - Maps and offline downloads
+        - Tools, radio statistics, or coverage
         - Settings, onboarding, or updates
         - Layout, keyboard, or accessibility
         - Crash, freeze, or performance
