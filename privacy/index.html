@@ -47,7 +47,7 @@
       <div class="brand"><span class="mark" aria-hidden="true"></span>Meshtail</div>
       <p class="eyebrow">Privacy</p>
       <h1>Privacy Policy</h1>
-      <p class="effective">Effective December 18, 2026</p>
+      <p class="effective">Effective December 20, 2026</p>
       <nav class="language-nav" aria-label="Policy language">
         <ul>
           <li><a href="./" lang="en" hreflang="en" aria-current="page">English</a></li>
@@ -62,6 +62,8 @@
     <main id="policy-content" tabindex="-1">
       <div class="intro"><p>Meshtail is a companion app for MeshCore radios, operated by Meshtail. Questions or deletion requests: <a href="mailto:support@meshtail.app">support@meshtail.app</a>.</p></div>
 
+      <p>Build 97 and Android internal build 98 have no supporter checkout. The new private reporting flow is in development. Which controls you see depends on your version.</p>
+
       <section aria-labelledby="device-radio"><h2 id="device-radio">Data on your device and radio</h2>
         <p>Meshtail stores app settings, radio connection details, contacts, chats, map downloads and caches, and activity/diagnostic history on your device so the app can work off-grid. You can clear message and heard history, map data, and other saved app data using the app's controls; uninstalling removes app-managed local data unless you or your device have kept a backup. Exported files and backups remain wherever you save or share them.</p>
         <p>When you connect over Bluetooth, USB, or local Wi-Fi, Meshtail exchanges data with your radio. Messages, location advertisements, and other transmissions you choose to make can travel through the MeshCore network and be received or relayed by other radios or room servers. Meshtail does not operate those networks or control what other participants retain. Do not treat a public mesh transmission as private.</p>
@@ -71,7 +73,9 @@
 
       <section aria-labelledby="internet"><h2 id="internet">Optional internet access</h2>
         <p>Meshtail asks before its optional internet features run. Offline-only mode blocks new app-initiated optional third-party requests; requests already started or queued may complete. Already downloaded map tiles can still be shown. Turning on internet access does not itself publish your chats or radio keys.</p>
-        <p>If you use online maps or download offline areas, the selected tile provider (OpenStreetMap, CARTO, Esri, OpenTopoMap, or Coalition) receives tile requests that indicate the map area and your IP address. Link previews, inline images, and links you choose to open contact their destination providers, which can see your IP address and the requested URL or area. Direct-APK update checks contact ve6btc.com; firmware-release checks may contact GitHub. Providers handle data under their own policies. Cached map tiles and downloaded areas stay on your device until you clear them or uninstall the app.</p>
+        <p>If you use online maps or download offline areas, the selected tile provider (OpenStreetMap, OpenTopoMap, or Coalition) receives tile requests that indicate the map area and your IP address. Link previews, inline images, and links you choose to open contact their destination providers, which can see your IP address and the requested URL or area. Direct-APK update checks contact ve6btc.com; firmware-release checks may contact GitHub. Providers handle data under their own policies. Cached map tiles and downloaded areas stay on your device until you clear them or uninstall the app.</p>
+        <p>Build 97 and Android internal build 98 can also request map tiles from CARTO or Esri. Versions that retire those providers can still show previously saved tiles. In builds that load GIFs inline, the provider can see the request and your IP address. Opening a GIF link externally also discloses your IP address and the requested URL to the destination.</p>
+        <p>In versions with optional supporter purchases, Meshtail uses the App Store or Google Play to check prices and ownership, complete purchases and restore access. The store handles payment under its privacy policy. Meshtail does not save card details or receipts in radio profiles or backups. Purchases are tied to your account on that store. A transaction already started may finish after you switch to Offline-only.</p>
         <h3>Terrain and elevation</h3>
         <p>For antenna coverage and line of sight, build 97 sends the requested coordinates to Open-Meteo. Versions using Copernicus DEM download the terrain blocks they need from Amazon Web Services (AWS). AWS can see your IP address and the requested area. Meshtail calculates elevations on your device without sending exact coordinates to AWS in these requests.</p>
         <p>The app caches up to 64 MiB of terrain on your device. Offline-only mode uses available cached terrain. Automatic cleanup removes blocks unused for more than 30 days. Older blocks may be removed sooner to make room, and the operating system may clear the cache.</p>
@@ -92,7 +96,7 @@
         <p>Turning usage statistics off blocks new app usage events and requests that the SDK stop collection and delete local Analytics data. This local reset may be deferred until Analytics next initializes after you opt in again with online access. SDK work already started or queued may complete, and data already sent cannot be recalled. This local reset does not request deletion of data already held on servers.</p>
         <p>As checked on October 19, 2026, Analytics is configured to retain event-level data for 2 months and user-level data for 14 months, with reset on new activity enabled. New activity can extend the user-identifier retention period. These settings do not mean every record disappears exactly 2 or 14 months after installation; standard aggregated reports are not governed by these controls. Sharing Analytics data with Google products and services is disabled. Google services may process data globally.</p>
         <p><a href="https://policies.google.com/privacy?hl=en">Google privacy information</a></p>
-        <p><a href="https://support.google.com/analytics/answer/7667196">Analytics data retention</a></p>
+        <p><a href="https://support.google.com/analytics/answer/7667196?hl=en">Analytics data retention</a></p>
       </section>
 
       <section aria-labelledby="mlkit"><h2 id="mlkit">QR scanning and Google ML Kit</h2>
@@ -105,7 +109,9 @@
 
       <section aria-labelledby="support"><h2 id="support">Support and public reports</h2>
         <p>“Need help?” opens a draft in your email app. A diagnostics attachment is made only if you choose it; you review and send the message yourself. That file can include app/firmware and radio details, battery level, activity and error text, shortened node identifiers, repeater health, and node/channel names. It does not intentionally include passwords or radio keys. Email providers process messages under their own policies. We keep support correspondence only as long as needed to respond, investigate, and meet applicable obligations; email us to request deletion, subject to those obligations.</p>
-        <p>Meshtail does not offer in-app message or sender abuse reporting. Older releases may still let you prepare a user-composed email report containing your selected reason, conversation title, message text and time, and available sender information (a direct contact's public key or an unverified channel name or room-author prefix). That email is not sent automatically; you review and send it yourself, and any report you send is handled as support correspondence under the retention and deletion terms above. Blocking and hiding are local to your device. They do not remove messages already relayed through the mesh or moderate content for other people. Channel names and room-author codes are unverified and can be spoofed or changed.</p>
+        <p>Blocking and hiding are local to your device. They do not remove messages already relayed through the mesh or moderate content for other people. Channel sender names and room-author codes are unverified and can be spoofed or changed.</p>
+        <p>In versions that offer “Report message or sender”, Meshtail prepares an email draft with only your selections and any note you enter. It does not automatically add message contents, identifiers or diagnostic attachments. After previewing the draft and allowing online access, you can open it in your mail app, which may add your address or signature. You decide whether to send it. Explore and Offline-only mode allow preview only. We handle reports you send as support correspondence.</p>
+        <p>Older releases may still let you prepare a user-composed email report containing your selected reason, conversation title, message text and time, and available sender information (a direct contact's public key or an unverified channel sender name or room-author prefix). That email is not sent automatically; you review and send it yourself, and any report you send is handled as support correspondence under the retention and deletion terms above.</p>
         <p>“Report a bug” opens a public GitHub form. Meshtail prefills only app version, platform, and distribution. It does not automatically post a report or attach diagnostics. Anything you submit there is public and subject to GitHub's terms and retention rules. Send private logs or security concerns by email instead.</p>
       </section>
 

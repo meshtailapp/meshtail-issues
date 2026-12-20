@@ -6,8 +6,8 @@ body:
   - type: markdown
     attributes:
       value: |
-        Search existing requests first. This is a public discussion; do not include private radio information, messages, keys, or locations.
-        For private support or security concerns, email support@meshtail.app.
+        Search existing requests first. This is a public discussion. Leave out private radio information, messages, keys and locations.
+        For private support, safety or security concerns, email support@meshtail.app.
   - type: textarea
     id: problem
     attributes:

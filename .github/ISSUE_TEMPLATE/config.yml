@@ -1,5 +1,5 @@
 blank_issues_enabled: false
 contact_links:
-  - name: Private support or security concern
+  - name: Private support, safety or security concern
     url: https://github.com/meshtailapp/meshtail-issues#private-support
-    about: Email support@meshtail.app. Do not post private diagnostics or security-sensitive details in a public issue.
+    about: Email support@meshtail.app. Keep safety reports, private diagnostics and payment details out of public issues.

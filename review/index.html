@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#071321">
-  <meta name="description" content="Reviewer and support information for Meshtail, a companion app for MeshCore radios.">
-  <title>Reviewer and Support · Meshtail</title>
+  <meta name="description" content="Try Meshtail without a radio, manage unwanted messages, check beta availability and find private support for the MeshCore companion app.">
+  <title>Meshtail support and App Review guide</title>
   <style>
     :root { color-scheme:dark; --bg:#071321; --panel:#0d1d2e; --line:#1d3448; --text:#e9f3fa; --muted:#a7bbcb; --blue:#58a9ff; --teal:#58dfcf; }
     * { box-sizing:border-box; }
@@ -14,6 +14,11 @@
     a { color:#8ac5ff; text-decoration-thickness:1px; text-underline-offset:3px; }
     a:hover { color:var(--teal); }
     a:focus-visible { outline:3px solid var(--teal); outline-offset:4px; border-radius:2px; }
+    body { overflow-wrap:anywhere; }
+    .skip { position:absolute; left:12px; top:-160px; background:var(--panel); padding:10px; }
+    .skip:focus { top:12px; }
+    nav { display:flex; flex-wrap:wrap; gap:4px 20px; margin-top:18px; font-weight:600; }
+    nav a { display:inline-flex; align-items:center; min-height:44px; }
     .wrap { width:min(100% - 32px, 850px); margin:0 auto; padding:44px 0 72px; }
     header { padding:0 0 30px; border-bottom:1px solid var(--line); }
     .brand { display:inline-flex; align-items:center; gap:10px; color:var(--text); font-weight:700; letter-spacing:.02em; }
@@ -26,7 +31,7 @@
     h2 { margin:0 0 10px; color:#f5fbff; font-size:1.25rem; line-height:1.35; letter-spacing:-.01em; }
     p { margin:0 0 13px; color:#d1deea; }
     p:last-child { margin-bottom:0; }
-    .intro { margin-top:20px; padding:17px 19px; border:1px solid #24465d; border-left:3px solid var(--teal); border-radius:9px; background:#0d2132cc; }
+    .intro { margin-top:20px; padding:17px 19px; border:1px solid #24465d; border-left:3px solid var(--teal); background:#0d2132cc; }
     .intro p { color:var(--text); }
     footer { padding-top:25px; color:var(--muted); font-size:.9rem; }
     @media (min-width:700px) { .wrap { padding-top:58px; } section { padding:29px 0 27px; } }
@@ -34,19 +39,33 @@
   </style>
 </head>
 <body>
+  <a class="skip" href="#content">Skip to guide</a>
   <div class="wrap">
     <header>
       <div class="brand"><span class="mark" aria-hidden="true"></span>Meshtail</div>
-      <p class="eyebrow">Review information</p>
-      <h1>Reviewer and Support</h1>
-      <p class="lede">What Meshtail does, what hardware is needed, and how to explore without a radio.</p>
+      <p class="eyebrow">Help and testing</p>
+      <h1>Support and App Review guide</h1>
+      <p class="lede">Explore sample conversations, check your version or get help with a radio.</p>
+      <nav aria-label="On this page">
+        <a href="#explore">Walkthrough</a>
+        <a href="#builds">Versions</a>
+        <a href="#safety">Safety</a>
+        <a href="#supporter">Optional support</a>
+        <a href="#background">Android background connection</a>
+        <a href="#help">Get help</a>
+      </nav>
     </header>
-    <main>
-      <div class="intro"><p>Meshtail is a companion app for MeshCore radios. It connects to a compatible radio over Bluetooth, USB, or WiFi / TCP. Meshtail does not require a Meshtail account or offer purchases.</p></div>
+    <main id="content" tabindex="-1">
+      <div class="intro"><p>Meshtail is an independent companion app for compatible MeshCore radios. You can use all features without creating a Meshtail account or paying. Try a simulated network on your phone or connect your own radio for live traffic.</p></div>
+
+      <section aria-labelledby="builds"><h2 id="builds">Which version do I have?</h2>
+        <p>Open <strong>Settings → App → Diagnostics &amp; about</strong> to find your version and build. As of December 20, 2026, Google Play closed testing uses 1.2.83 (97). This is also the last confirmed TestFlight build. Version 1.2.84 (98) is available only in Google Play internal testing. Version 1.2.85 (99) is still in development.</p>
+        <p>These test versions keep checkout and support reminders off. The walkthrough below highlights differences between builds.</p>
+      </section>
 
       <section aria-labelledby="live"><h2 id="live">Live radio features</h2>
-        <p>Live mesh features require a compatible MeshCore Companion radio and a supported connection from your phone or device. Your phone by itself cannot transmit or receive mesh radio messages. With a radio connected, Meshtail can use the radio for supported conversations, contact and node information, and radio-dependent tools. Availability depends on the radio, firmware, connection, and mesh conditions.</p>
-        <p>Bluetooth and WiFi / TCP connect to a compatible radio; USB / Serial requires a supported radio, cable, and device connection. Meshtail does not provide radio hardware, network coverage, or a mesh service. No login or purchase is needed to use the app.</p>
+        <p>Connect a compatible MeshCore Companion radio over Bluetooth or a supported local Wi-Fi / TCP connection. USB serial requires compatible hardware and platform support. A phone alone cannot exchange live mesh radio messages.</p>
+        <p>Messages, node information and radio tools depend on firmware, permissions and a reachable network. The mesh can work without an internet connection. Downloading maps or new terrain data requires internet access.</p>
       </section>
 
       <section aria-labelledby="explore"><h2 id="explore">Explore without a radio</h2>
@@ -67,6 +86,20 @@
         </video>
       </section>
 
+      <section aria-labelledby="safety"><h2 id="safety">Unwanted messages and sender safety</h2>
+        <p>In Chats, open Public or a direct conversation such as Ava Stone. Long-press a received message. Choose <strong>Hide this message locally</strong> or use the block action. A direct contact can be blocked by key. Channel sender names are unverified and can be copied or changed.</p>
+        <p>Use <strong>Settings → App → Blocks &amp; filters</strong> for local rules and <strong>Settings → App → Organize → Blocked senders</strong> to review or undo a block. These controls act on your device. Meshtail cannot silence another radio or delete relayed copies.</p>
+        <h3>Report a concern privately</h3>
+        <p>If your build lacks a reporting option, email <a href="mailto:support@meshtail.app">support@meshtail.app</a>. Describe what happened without including private messages, keys, names or locations. Keep safety reports out of public GitHub issues.</p>
+        <p>The new reporting flow is in development. When available, long-press a received message, choose <strong>Report message or sender</strong>, choose what to report and a reason, then review the draft. Explore and Offline-only allow preview only. With online access allowed, you can open your email app and decide whether to send it. The app adds no message contents, identifiers or diagnostic attachments automatically. Your email app may add your address or signature.</p>
+      </section>
+
+      <section aria-labelledby="supporter"><h2 id="supporter">Optional support in eligible store releases</h2>
+        <p>The planned one-time purchase removes a support reminder. All features stay free. There is no subscription. Explore and the beta builds above have no purchase flow.</p>
+        <p>In a release with purchases enabled, exit Explore and tap the heart on the main Connect screen before pairing. Allow online access if prompted. If you previously chose Stay offline, turn off Offline-only in Settings. You can check the store price or choose <strong>Restore purchase</strong> without a radio. Once connected, the same page is under <strong>Settings → App → Support Meshtail</strong>.</p>
+        <p>The first real radio connection starts seven days without automatic reminders. After that, opening Settings or Repeater Manager can show an eight-second reminder when an offer is available. An untouched reminder closes on its own. The timer never starts a purchase. Ownership is tied to the account on the store where you purchased.</p>
+      </section>
+
       <section aria-labelledby="background"><h2 id="background">Keeping an Android radio connection active</h2>
         <p>To keep a user-started radio connection active when Meshtail is in the background, first connect to a radio from the app, then open Settings &gt; App and turn on “Keep connected in background.” Android uses a connected-device foreground service while maintaining the connection and shows an ongoing notification.</p>
         <p>The service supports the active companion connection while the app is off-screen, allowing incoming radio events to be processed without waiting for the user to reopen Meshtail. Radio I/O remains in the app's main isolate. Android power management can still affect background operation; this is not a guarantee against process termination.</p>
@@ -75,7 +108,7 @@
 
       <section aria-labelledby="data"><h2 id="data">Local data and optional online diagnostics</h2>
         <p>Contacts and messages are stored on the device. Mesh transmissions you choose to make can be received or relayed by other radios or room servers; do not treat public mesh traffic as private. Meshtail does not operate or control those networks.</p>
-        <p>Optional crash reporting is off by default and can be enabled by the user. It requires the user's “Share crash reports” choice and online access. The app also asks before optional internet features run. See the <a href="../privacy/">Privacy Policy</a> for details about local data, network requests, and support materials.</p>
+        <p>Crash reports and usage statistics are separate, optional choices. Both start off and require online access. Android QR scanning uses Google ML Kit, whose metrics operate independently of these choices and Offline-only mode. The <a href="../privacy/">privacy policy</a> explains these services, map providers, support emails and deletion requests.</p>
       </section>
 
       <section aria-labelledby="demonstration"><h2 id="demonstration">Background connection demonstration</h2>
@@ -86,8 +119,11 @@
         </video>
         <p><a href="meshtail-background-captioned.mp4">Direct captioned video link</a>. About 30 seconds, no audio; idle waits are removed without changing the order of actions. Captions explain the foreground service's purpose and user controls. The Android System serial-console notice belongs to the emulator, not Meshtail. This demonstrates the service lifecycle, not actual background message delivery or RF/Bluetooth performance.</p>
       </section>
+      <section aria-labelledby="help"><h2 id="help">Get help</h2>
+        <p>Email <a href="mailto:support@meshtail.app">support@meshtail.app</a> for private help. For a software problem you can describe publicly, <a href="https://github.com/meshtailapp/meshtail-issues/issues">check existing reports</a> or <a href="https://github.com/meshtailapp/meshtail-issues/issues/new?template=bug_report.yml">report a bug</a>. Include the build number, operating system and steps to reproduce the problem. Redact all personal and radio information first.</p>
+      </section>
     </main>
-    <footer><p>Questions or support: <a href="mailto:support@meshtail.app">support@meshtail.app</a></p></footer>
+    <footer><p><a href="../privacy/">Privacy in six languages</a> · <a href="#content">Back to top</a></p></footer>
   </div>
 </body>
 </html>
