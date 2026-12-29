@@ -7,6 +7,7 @@ This changelog records changes between publicly available releases of MeshTail, 
 Compared with the previous publicly available build (1.2.91, build 105). These are changes in the current release candidate; availability and the final scope will be confirmed after store review.
 
 ### Messages and conversations
+- Closing a chat menu preserves your place in older messages. Reading through multiple pages now counts the unread messages you saw on earlier pages. [#712](https://github.com/meshtailapp/meshtail-issues/issues/712), [#716](https://github.com/meshtailapp/meshtail-issues/issues/716)
 - More reliable jump-to-latest arrow and unread indicator across direct messages, channels and rooms, including when a message arrives during scrolling. [#709](https://github.com/meshtailapp/meshtail-issues/issues/709)
 - Search results open the matching message; improved visible context, search focus, filters and keyboard handling. [#617](https://github.com/meshtailapp/meshtail-issues/issues/617), [#653](https://github.com/meshtailapp/meshtail-issues/issues/653), [#672](https://github.com/meshtailapp/meshtail-issues/issues/672), [#687](https://github.com/meshtailapp/meshtail-issues/issues/687)
 - Improved notification navigation and conversation reuse. [#606](https://github.com/meshtailapp/meshtail-issues/issues/606)
@@ -34,6 +35,9 @@ Compared with the previous publicly available build (1.2.91, build 105). These a
 - Discover map/list views, grouped markers and cached map tiles; improved survey search, recording controls and focus. [#642](https://github.com/meshtailapp/meshtail-issues/issues/642), [#689](https://github.com/meshtailapp/meshtail-issues/issues/689), [#705](https://github.com/meshtailapp/meshtail-issues/issues/705)
 
 ### Settings and tools
+- The Companion console uses the compact Repeater Admin layout for common actions and keeps the separate device and history controls.
+- About shows the licence text on a separate line so it can wrap on small screens. [#715](https://github.com/meshtailapp/meshtail-issues/issues/715)
+- Check for MeshTail app updates in your device’s store. The app still shows its installed version and retains the separate radio firmware controls.
 - Expanded multilingual Settings search with clearer unavailable-option explanations and direct access to relevant controls. [#618](https://github.com/meshtailapp/meshtail-issues/issues/618), [#636](https://github.com/meshtailapp/meshtail-issues/issues/636), [#647](https://github.com/meshtailapp/meshtail-issues/issues/647), [#648](https://github.com/meshtailapp/meshtail-issues/issues/648), [#682](https://github.com/meshtailapp/meshtail-issues/issues/682), [#683](https://github.com/meshtailapp/meshtail-issues/issues/683)
 - Select saved regions per channel. [#675](https://github.com/meshtailapp/meshtail-issues/issues/675)
 - More readable live noise-floor chart, timestamps, gaps and statistics; better temperature/distance units, frequency entry, Console search, activity and RX log filtering. [#596](https://github.com/meshtailapp/meshtail-issues/issues/596), [#656](https://github.com/meshtailapp/meshtail-issues/issues/656), [#658](https://github.com/meshtailapp/meshtail-issues/issues/658), [#660](https://github.com/meshtailapp/meshtail-issues/issues/660), [#661](https://github.com/meshtailapp/meshtail-issues/issues/661), [#680](https://github.com/meshtailapp/meshtail-issues/issues/680)
