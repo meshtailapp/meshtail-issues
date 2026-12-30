@@ -4,7 +4,10 @@ This changelog records changes between publicly available releases of MeshTail, 
 
 ## 1.3.0 (build 126) — Unreleased
 
-Compared with the previous publicly available build (1.2.91, build 105). This update includes the changes prepared for 125 plus the corrections below. Neither store has received 126 yet.
+Compared with the previous publicly available build (1.2.91, build 105). This update includes the changes prepared for 125 plus the corrections below.
+
+- iOS. Build 126 has been uploaded to App Store Connect.
+- Android. Build 126 has been uploaded to Google Play Console.
 
 ### Messages and conversations
 - On Android, reading a conversation prevents an older grouped notification summary from reappearing after it finishes posting. [#713](https://github.com/meshtailapp/meshtail-issues/issues/713)
@@ -110,3 +113,4 @@ Compared with the previous publicly available build (1.2.91, build 105). These a
 
 ### Release status
 This entry is not a claim that every referenced issue is fully resolved. Hardware-specific connection reports and native badge display still need verification. Store submission and availability dates will be recorded here after confirmation.
+
