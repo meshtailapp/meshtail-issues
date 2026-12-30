@@ -2,12 +2,12 @@
 
 This changelog records changes between publicly available releases of MeshTail, not intermediate development or beta builds. Android and iOS share a release number; platform-specific differences are noted. An entry marked **Unreleased** describes planned changes, not app-store availability.
 
-## 1.3.0 (build 126) — Submitted for Review
+## 1.3.0 (build 126) — Android released · iOS submitted for review
 
 Compared with the previous publicly available build (1.2.91, build 105). This update includes the changes prepared for 125 plus the corrections below.
 
 - iOS. Apple shows Waiting for Review as of December 30, 2026. Automatic release is selected for all eligible users after approval.
-- Android. Google Play shows the production update in review as of December 30, 2026. The full rollout is set to publish automatically after approval.
+- Android. Google Play released 1.3.0 (126) on December 30, 2026, with a full rollout across all 176 targeted countries and regions.
 
 ### Messages and conversations
 - On Android, reading a conversation prevents an older grouped notification summary from reappearing after it finishes posting. [#713](https://github.com/meshtailapp/meshtail-issues/issues/713)
@@ -113,5 +113,6 @@ Compared with the previous publicly available build (1.2.91, build 105). These a
 
 ### Release status
 This entry is not a claim that every referenced issue is fully resolved. Hardware-specific connection reports and native badge display still need verification. Store submission and availability dates will be recorded here after confirmation.
+
 
 
