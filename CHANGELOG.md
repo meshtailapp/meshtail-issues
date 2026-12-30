@@ -7,8 +7,10 @@ This changelog records changes between publicly available releases of MeshTail, 
 Compared with the previous publicly available build (1.2.91, build 105). These are changes in the current release candidate; availability and the final scope will be confirmed after store review.
 
 ### Messages and conversations
+- On Android, reading a conversation prevents an older grouped notification summary from reappearing after it finishes posting. [#713](https://github.com/meshtailapp/meshtail-issues/issues/713)
 - Reading a conversation clears a reaction notification after any pending alert finishes posting. [#718](https://github.com/meshtailapp/meshtail-issues/issues/718)
 - Closing a chat menu preserves your place in older messages. Reading through multiple pages now counts the unread messages you saw on earlier pages. [#712](https://github.com/meshtailapp/meshtail-issues/issues/712), [#716](https://github.com/meshtailapp/meshtail-issues/issues/716)
+- If an older page fails to load, you can still retry after jumping to the latest message or interrupting the jump. [#712](https://github.com/meshtailapp/meshtail-issues/issues/712), [#716](https://github.com/meshtailapp/meshtail-issues/issues/716)
 - More reliable jump-to-latest arrow and unread indicator across direct messages, channels and rooms, including when a message arrives during scrolling. [#709](https://github.com/meshtailapp/meshtail-issues/issues/709)
 - Search results open the matching message; improved visible context, search focus, filters and keyboard handling. [#617](https://github.com/meshtailapp/meshtail-issues/issues/617), [#653](https://github.com/meshtailapp/meshtail-issues/issues/653), [#672](https://github.com/meshtailapp/meshtail-issues/issues/672), [#687](https://github.com/meshtailapp/meshtail-issues/issues/687)
 - Improved notification navigation and conversation reuse. [#606](https://github.com/meshtailapp/meshtail-issues/issues/606)
