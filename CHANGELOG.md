@@ -2,11 +2,60 @@
 
 This changelog records changes between publicly available releases of MeshTail, not intermediate development or beta builds. Android and iOS share a release number; platform-specific differences are noted. An entry marked **Unreleased** describes planned changes, not app-store availability.
 
-## 1.3.0 (build 126) — Android released · iOS submitted for review
+## 1.3.1 (build 127) — Unreleased
+
+Compared with 1.3.0 (build 126) on Android and iOS. These changes are prepared for a future release.
+
+  ### Find a node and understand what you heard
+
+- Network → Heard now shows search when unsaved nodes are the only results. Show on map opens the selected node in Discover before you add it. [Map](https://github.com/meshtailapp/meshtail-issues/issues/727) · [Heard search](https://github.com/meshtailapp/meshtail-issues/issues/733)
+- Heard and Discover show distance in the chosen units when both positions are known. A recent direct reply can establish two-way evidence. Missing or conflicting hops stay unknown. [Link details](https://github.com/meshtailapp/meshtail-issues/issues/728)
+- Discover can copy a point or marker’s coordinates. The path-width filter distinguishes measured widths from unknowns. All five choices announce their selection on the button itself. The Auto-add shortcut opens settings without applying changes. [Copy coordinates](https://github.com/meshtailapp/meshtail-issues/issues/736) · [Path-width filter](https://github.com/meshtailapp/meshtail-issues/issues/762)
+- Network → Add contact → Add manually offers an explicit replacement confirmation on a full radio after checking Overwrite oldest. Radio favourites remain protected. [Full contact table](https://github.com/meshtailapp/meshtail-issues/issues/729)
+
+### Follow traffic and plan coverage
+
+- Tools → Live Packets → Live map follows up to five recent local paths. A new reception highlights known adjacent hops once. Tap the observation to inspect it. Unresolved links stay visible as gaps. [Live map](https://github.com/meshtailapp/meshtail-issues/issues/735) · [Path highlight](https://github.com/meshtailapp/meshtail-issues/issues/741)
+- Tools → RX Log now finds compact node and hop prefixes. RX traffic is searchable in Settings. The view button beside search switches to compact rows showing packet type, time and available signal. Tap for full details. [Prefix search](https://github.com/meshtailapp/meshtail-issues/issues/740) · [RX traffic](https://github.com/meshtailapp/meshtail-issues/issues/734) · [Compact rows](https://github.com/meshtailapp/meshtail-issues/issues/761)
+- **Tools → RX Log → RX traffic → Signal ranges** shows the lowest and highest RSSI and SNR for each period. When only some packets have that metric, it shows how many readings are available. Pause keeps the comparison in place and tapping a period opens its records. [#776](https://github.com/meshtailapp/meshtail-issues/issues/776)
+- **RX traffic** now shows the latest retained reception, its time, RSSI and SNR. Tap it to inspect that one record. Pause freezes it, and Back keeps the chosen window and session. [#782](https://github.com/meshtailapp/meshtail-issues/issues/782)
+- **Tools → Diagnostics → Noise Floor** now lets you tap a reading or step through the live chart. Each point shows its value and the time it reached the phone. The marker follows that sample until it leaves the visible chart. The existing samples stay local to the screen. [#777](https://github.com/meshtailapp/meshtail-issues/issues/777)
+- Map → More → Map appearance offers a persistent, optional Maidenhead grid. Offline map size estimates stay responsive during zoom. [Locator grid](https://github.com/meshtailapp/meshtail-issues/issues/742) · [Offline maps](https://github.com/meshtailapp/meshtail-issues/issues/725)
+- In Tools → Antenna Coverage, press and hold to position the antenna. Pick a known repeater for a draft point and edit a saved comparison’s height. A normal tap still inspects the estimate. Settings search finds Coverage, Survey and both coordinate forms. [Placement](https://github.com/meshtailapp/meshtail-issues/issues/731) · [Search](https://github.com/meshtailapp/meshtail-issues/issues/748)
+- **Map → More → Live map** and **RX Log → Live map** open the same current-session traffic view. Back returns to the original camera or the filtered log. On the main map, **Fit main group** can frame a cluster without a distant outlier. **Fit all** remains available. [Map shortcut](https://github.com/meshtailapp/meshtail-issues/issues/773) · [RX shortcut](https://github.com/meshtailapp/meshtail-issues/issues/763) · [Group framing](https://github.com/meshtailapp/meshtail-issues/issues/769)
+- **Map → More → Filters & tools → Live traffic** draws recent paths beneath the pins on the main map. The optional layer shows up to five paths for eight seconds. It leaves gaps at hidden, ambiguous or stale positions and clears when you freeze the map, switch radios or leave it. [#774](https://github.com/meshtailapp/meshtail-issues/issues/774)
+- **Map → node count** now shows phone and radio coordinates together. Both follow the selected format and refresh while the sheet is open. Phone altitude and accuracy stay with the phone fix. Invalid accuracy values no longer break the map. [#778](https://github.com/meshtailapp/meshtail-issues/issues/778)
+- **My location**, the location settings tile and **Node details** now use the selected coordinate format. Unnamed offline areas follow the centre format, and existing area names and entry precision remain intact. [#780](https://github.com/meshtailapp/meshtail-issues/issues/780)
+- Antenna Coverage explains when a change to the radio or scan makes an open estimate obsolete. An expired editor cannot save its old values. [Coverage edits](https://github.com/meshtailapp/meshtail-issues/issues/770)
+
+### Check repeaters and radio settings
+
+- Repeater Neighbours has a map for uniquely located nodes. In Node details & telemetry, the full channel header now opens the battery channel and chemistry editor. Battery evidence and fallback labels are localized. [Neighbours](https://github.com/meshtailapp/meshtail-issues/issues/737) · [Battery controls](https://github.com/meshtailapp/meshtail-issues/issues/732) · [Translations](https://github.com/meshtailapp/meshtail-issues/issues/738)
+- **Repeater Admin → Stats** and **Guest Status** explain the recorded error flags. A reading of 0x0005 shows a dropped packet and a prolonged break in receive mode. The original value stays visible, including any unfamiliar bits. [#775](https://github.com/meshtailapp/meshtail-issues/issues/775)
+- The Remote Node Manager status scrolls at large text sizes. Settings search takes you to the actual UTC offset, Board controls, Advanced radio or Companion buzzer entry. Unavailable options explain the limitation. Buzzer support needs an explicit read. [Status](https://github.com/meshtailapp/meshtail-issues/issues/755) · [UTC offset](https://github.com/meshtailapp/meshtail-issues/issues/756) · [Radio sections](https://github.com/meshtailapp/meshtail-issues/issues/757) · [Buzzer](https://github.com/meshtailapp/meshtail-issues/issues/759)
+- **Settings → MeshCore → Power & battery → Battery history** shows the current voltage and up to 60 readings while the screen is open. Settings search goes straight to the chart. Long-press a point to inspect it. Low battery opens the existing notification control. Readings clear on exit or radio changes. [#779](https://github.com/meshtailapp/meshtail-issues/issues/779)
+- Companion CLI keeps Run beside the draft after the keyboard closes. Its MeshCore 1.19 guide has translated, searchable GPS and display topics. Reference text cannot send a command. [Console layout](https://github.com/meshtailapp/meshtail-issues/issues/758) · [Command guide](https://github.com/meshtailapp/meshtail-issues/issues/760)
+- **Network → Watchlist** and **Tools → Remote Node Manager → Favourite companions** show starred companions and the age of their latest saved battery reading. Managed nodes remain separate. Four manager actions are now searchable. [Watchlist](https://github.com/meshtailapp/meshtail-issues/issues/767) · [Manager search](https://github.com/meshtailapp/meshtail-issues/issues/768)
+- In **Favourite companions**, search eligible contacts and star one directly. The same preference is used in Network. A rejected save stays available for retry. A second Add keeps the star, even with a slow first save. [#785](https://github.com/meshtailapp/meshtail-issues/issues/785)
+- Settings search opens the existing default flood scope control. The Tune readout keeps the precise fractional bandwidth and shows the current spreading factor, including SF5 and SF6 when reported. [Scope](https://github.com/meshtailapp/meshtail-issues/issues/765) · [Tune](https://github.com/meshtailapp/meshtail-issues/issues/766)
+- **Radio Presets** and **Tune** find EU/UK (Narrow) by German country names in all six languages. Searching for 869,618 or 869.618 MHz shows all seven matching profiles. Drag the list to hide the keyboard. Selection opens a preview for review. [#786](https://github.com/meshtailapp/meshtail-issues/issues/786)
+
+### Move through the app and manage messages
+
+- Back closes the current search first. Chats and Network retain their details independently. A phone swipe reveals the correct underlying list and preserves drafts on cancellation. [Map](https://github.com/meshtailapp/meshtail-issues/issues/745) · [Chat search](https://github.com/meshtailapp/meshtail-issues/issues/746) · [Back ownership](https://github.com/meshtailapp/meshtail-issues/issues/747) · [Chats swipe](https://github.com/meshtailapp/meshtail-issues/issues/749) · [Network swipe](https://github.com/meshtailapp/meshtail-issues/issues/750)
+- **Long-press a message** with the keyboard open. When there’s little room, Reply and Copy text move above the preview and reactions. A roomy screen keeps the preview first. The draft survives both actions. [#783](https://github.com/meshtailapp/meshtail-issues/issues/783)
+- Channel info and Notifications come before Delete. Blocked senders have separate rows and individually labelled Unblock actions. Both menu names find the list in Settings. Saved rules are searchable, and the editor works with the landscape keyboard open. [Channel menu](https://github.com/meshtailapp/meshtail-issues/issues/739) · [Blocked senders](https://github.com/meshtailapp/meshtail-issues/issues/730) · [Search](https://github.com/meshtailapp/meshtail-issues/issues/754) · [Rule editor](https://github.com/meshtailapp/meshtail-issues/issues/752)
+- Settings search now keeps the query and Clear accessible when the keyboard opens. Coordinate format opens at the picker, and chat colour searches land on the matching control. [Keyboard](https://github.com/meshtailapp/meshtail-issues/issues/753) · [Coordinate format](https://github.com/meshtailapp/meshtail-issues/issues/751)
+- **Settings → App → Appearance** is next to Language. **Preview themes** shows light and dark chat samples with your saved colours before you select a theme. Search opens the same control and Back restores the query. [#784](https://github.com/meshtailapp/meshtail-issues/issues/784)
+- **Chats → Favourites** uses stars from Network. **Sensors** finds conversations with known sensor contacts. Both filters work with groups and search. An Apple Maps link with a supported coordinate pair now offers **Open map** on the message. [Chats filters](https://github.com/meshtailapp/meshtail-issues/issues/772) · [Shared locations](https://github.com/meshtailapp/meshtail-issues/issues/771)
+- **Blocked senders** can be searched by visible labels. The matching row keeps its Unblock action and shows whether the change was saved. [Blocked sender search](https://github.com/meshtailapp/meshtail-issues/issues/764)
+- **Node details → Telemetry → Reorder channels** keeps the Close button visible. The instructions scroll with the list, including on short landscape screens with large text. [#781](https://github.com/meshtailapp/meshtail-issues/issues/781)
+
+## 1.3.0 (build 126) — Android and iOS released
 
 Compared with the previous publicly available build (1.2.91, build 105). This update includes the changes prepared for 125 plus the corrections below.
 
-- iOS. Apple shows Waiting for Review as of December 30, 2026. Automatic release is selected for all eligible users after approval.
+- iOS. The Canadian App Store showed version 1.3.0 on January 2, 2027. Availability varies by storefront. [App Store](https://apps.apple.com/ca/app/meshtail/id6825027395)
 - Android. Google Play released 1.3.0 (126) on December 30, 2026, with a full rollout across all 176 targeted countries and regions.
 
 ### Messages and conversations
@@ -59,13 +108,13 @@ Compared with the previous publicly available build (1.2.91, build 105). This up
 - Translation, accessibility, keyboard, text scaling and layout improvements throughout all supported languages.
 
 ### Release status
-Both stores currently offer 1.2.91 (105). The original iPhone send report, OpenHop connection drops, Android notification ordering and native badge display still need device confirmation. Coverage is a planning estimate.
+The original iPhone send report, OpenHop connection drops, Android notification ordering and native badge display still need device confirmation. Coverage is a planning estimate.
 
 ## Build 125 — Unreleased
 
 Superseded by 126. This earlier candidate was never released.
 
-Compared with the previous publicly available build (1.2.91, build 105). These are changes in the current release candidate; availability and the final scope will be confirmed after store review.
+These changes were prepared after 1.2.91 (build 105) and went into the public 1.3.0 release.
 
 ### Messages and conversations
 - On Android, reading a conversation prevents an older grouped notification summary from reappearing after it finishes posting. [#713](https://github.com/meshtailapp/meshtail-issues/issues/713)
